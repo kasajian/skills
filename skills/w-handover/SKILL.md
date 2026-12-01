@@ -1,10 +1,10 @@
 ---
-name: work-handover
+name: w-handover
 description: Write a handover document so a future session can pick up where this one left off - either an ephemeral chat code block for an immediate fresh-context handoff, or a durable in-repo file to resume days later. Use when hitting context limits, switching focus, ending a work session, checkpointing mid-session, or handing a project to another session. Invoke with 'handoff' for the ephemeral chat version, or 'for project NAME' to persist under projects/.
 argument-hint: "handoff for an ephemeral chat code block, or 'for project NAME' to persist in-repo (e.g., 'for project login-refactor')"
 ---
 
-# work-handover
+# w-handover
 
 One skill, two modes. Write a handover document so a future session can pick up where this one left off without re-reading the full conversation history. The document is context for the next agent, not a command queue.
 
@@ -14,10 +14,10 @@ One skill, two modes. Write a handover document so a future session can pick up 
 ## How the user invokes
 
 ```
-initiate work-handover handoff                    ->  ephemeral mode (chat code block)
-initiate work-handover for project login          ->  durable mode, project "login"
-initiate work-handover for proj login             ->  durable mode, project "login"
-initiate work-handover                            ->  durable mode, project "default"
+initiate w-handover handoff                    ->  ephemeral mode (chat code block)
+initiate w-handover for project login          ->  durable mode, project "login"
+initiate w-handover for proj login             ->  durable mode, project "login"
+initiate w-handover                            ->  durable mode, project "default"
 ```
 
 **Mode decision:**
@@ -75,7 +75,7 @@ No repo is required for this mode.
 1. **Read project config and any prior handover.** Read AGENTS.md / CLAUDE.md / equivalent first. If `projects/<name>/HANDOVER.md` exists, read it before writing - carry forward anything still true (done work, decisions, traps) instead of starting from a blank page.
 2. **Ensure the project directory exists.** Check `projects/<name>/` under the repo root; create `projects/` and `projects/<name>/` if absent. **Repo root detection:** look for a `.git` directory or other VCS marker. If none found, ask the user where to place the `projects/` directory (default: current working directory).
 3. **Write `projects/<name>/HANDOVER.md`** using the shared template (section 6 becomes the onboarding list, HANDOVER.md last). Overwrite the previous file - it is superseded by the current session state, minus anything still true that you carried forward.
-4. **Suggest work-persist (optional):** "If you made any design decisions or learned something about how this project should work, consider running `work-persist` to record them for future sessions."
+4. **Suggest w-persist (optional):** "If you made any design decisions or learned something about how this project should work, consider running `w-persist` to record them for future sessions."
 
 ## Edge cases
 
@@ -84,8 +84,8 @@ No repo is required for this mode.
 
 ## What this skill does NOT do
 
-- Does NOT persist architectural decisions or user preferences (that is `work-persist`).
-- Does NOT scaffold project conventions (that is `work-setup`).
+- Does NOT persist architectural decisions or user preferences (that is `w-persist`).
+- Does NOT scaffold project conventions (that is `w-setup`).
 - Does NOT commit or push anything to git.
 
 ## Dependencies

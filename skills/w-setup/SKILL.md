@@ -1,12 +1,12 @@
 ---
-name: work-setup
-description: Create a project workspace (projects/NAME/) under the repo root so you and future agents have a place to organize work across sessions. Run once at the start of a new unit of work - a feature, bug, refactor, or any multi-step task. Sets up the folder that work-handover and work-persist later write into.
+name: w-setup
+description: Create a project workspace (projects/NAME/) under the repo root so you and future agents have a place to organize work across sessions. Run once at the start of a new unit of work - a feature, bug, refactor, or any multi-step task. Sets up the folder that w-handover and w-persist later write into.
 argument-hint: "What are you working on? (e.g., 'for project login-refactor')"
 ---
 
-# work-setup
+# w-setup
 
-Create a project workspace so you and future agents have a place to track tasks and organize work across sessions. Sets up the minimal structure needed by `work-handover` and `work-persist`.
+Create a project workspace so you and future agents have a place to track tasks and organize work across sessions. Sets up the minimal structure needed by `w-handover` and `w-persist`.
 
 ## When to use
 
@@ -15,9 +15,9 @@ At the start of a new unit of work - a feature, bug, user story, refactoring, or
 ## How the user invokes
 
 ```
-initiate work-setup                     ->  project name "default"
-initiate work-setup for project login   ->  project name "login"
-initiate work-setup for proj login      ->  project name "login"
+initiate w-setup                     ->  project name "default"
+initiate w-setup for project login   ->  project name "login"
+initiate w-setup for proj login      ->  project name "login"
 ```
 
 ## Project name detection
@@ -61,8 +61,8 @@ But only if the user explicitly wants them. Default is just the directory + task
 
 ## What this skill does NOT do
 
-- Does NOT write a handover document (that is `work-handover`).
-- Does NOT persist architectural decisions or user preferences (that is `work-persist`).
+- Does NOT write a handover document (that is `w-handover`).
+- Does NOT persist architectural decisions or user preferences (that is `w-persist`).
 - Does NOT create agent-instruction files (AGENTS.md, CLAUDE.md, etc.).
 - Does NOT commit or push anything to git.
 

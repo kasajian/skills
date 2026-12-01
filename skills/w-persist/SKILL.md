@@ -1,16 +1,16 @@
 ---
-name: work-persist
-description: Persist/summarizing the current session's technical constraints, and user preferences into the repo's documentation (ARCHITECTURE.md, AGENTS.md, README.md). Use mid-session after a design decision, when the session has learned something about how the project should work, or when work-handover suggests it. Writes durable repo docs, unlike work-handover which writes the session handover.
+name: w-persist
+description: Persist/summarizing the current session's technical constraints, and user preferences into the repo's documentation (ARCHITECTURE.md, AGENTS.md, README.md). Use mid-session after a design decision, when the session has learned something about how the project should work, or when w-handover suggests it. Writes durable repo docs, unlike w-handover which writes the session handover.
 argument-hint: none
 ---
 
-# work-persist
+# w-persist
 
 Summarize the architectural decisions, technical reasoning, and project mandates established in the current session to ensure continuity for future agents.
 
 ## When to use
 
-Mid-session after making a design decision or learning something about how the project should work. Also invoked automatically as part of `work-handover` (suggested, not forced).
+Mid-session after making a design decision or learning something about how the project should work. Also invoked automatically as part of `w-handover` (suggested, not forced).
 
 ## Guidelines
 
@@ -57,17 +57,17 @@ When deciding where to persist information:
 
 ## Examples
 
-User: "run work-persist"
-Agent: "I will use the work-persist skill to analyze our session, extract the reasoning behind our architectural choices, and update the appropriate documentation files. First, I'll survey existing docs like ARCHITECTURE.md to see where architectural decisions and technical mandates should go, then update AGENTS.md only for agent-specific guidance."
+User: "run w-persist"
+Agent: "I will use the w-persist skill to analyze our session, extract the reasoning behind our architectural choices, and update the appropriate documentation files. First, I'll survey existing docs like ARCHITECTURE.md to see where architectural decisions and technical mandates should go, then update AGENTS.md only for agent-specific guidance."
 
-User: "run work-persist" (in a repo without ARCHITECTURE)
+User: "run w-persist" (in a repo without ARCHITECTURE)
 Agent: "I notice this repository lacks dedicated ARCHITECTURE.md. I will create these files to properly document the architectural decisions and technical constraints, then update AGENTS.md with agent-specific guidance only."
 
-User: "run work-persist after adding new library"
+User: "run w-persist after adding new library"
 Agent: "I'll update ARCHITECTURE.md to document the new library integration pattern, and AGENTS.md only if there are new agent behaviors or tools to use."
 
 ## What this skill does NOT do
 
-- Does NOT write a handover document (that is `work-handover`).
-- Does NOT create project directories or tasks.md (that is `work-setup`).
+- Does NOT write a handover document (that is `w-handover`).
+- Does NOT create project directories or tasks.md (that is `w-setup`).
 - Does NOT commit or push anything to git.
