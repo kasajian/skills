@@ -83,17 +83,17 @@ Or install individual skills:
     npx skills update locate-files --global
     ```
 
-- smart-commit
-  - Description: Generate a Conventional Commits message from staged changes, falling back to all unstaged/untracked changes when the staging area is empty.
+- w-gitcommit
+  - Description: Draft a Gitmoji Conventional Commit message and execute git commit from staged changes, or from all non-secret working-tree changes when the index is empty.
   - Install:
 
     ```bash
-    npx skills add -g kasajian/skills smart-commit
+    npx skills add -g kasajian/skills w-gitcommit
     ```
   - Update (per-skill):
 
     ```bash
-    npx skills update smart-commit --global
+    npx skills update w-gitcommit --global
     ```
 
 Notes
