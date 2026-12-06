@@ -1,7 +1,10 @@
 ---
 name: w-persist
-description: Persist/summarizing the current session's technical constraints, and user preferences into the repo's documentation (ARCHITECTURE.md, AGENTS.md, README.md). Use mid-session after a design decision, when the session has learned something about how the project should work, or when w-handover suggests it. Writes durable repo docs, unlike w-handover which writes the session handover.
+description: Persist the current session's technical constraints, architectural decisions, and user preferences into repo documentation (ARCHITECTURE.md, AGENTS.md, README.md). Use mid-session after a design decision or when the session learns how the project should work. Writes durable repo docs, not ephemeral session handoffs.
+disable-model-invocation: true
 argument-hint: none
+metadata:
+  author: kk
 ---
 
 # w-persist
@@ -10,7 +13,7 @@ Summarize the architectural decisions, technical reasoning, and project mandates
 
 ## When to use
 
-Mid-session after making a design decision or learning something about how the project should work. Also invoked automatically as part of `w-handover` (suggested, not forced).
+Mid-session after making a design decision or learning something about how the project should work.
 
 ## Guidelines
 
@@ -68,6 +71,5 @@ Agent: "I'll update ARCHITECTURE.md to document the new library integration patt
 
 ## What this skill does NOT do
 
-- Does NOT write a handover document (that is `w-handover`).
-- Does NOT create project directories or tasks.md (that is `w-setup`).
+- Does NOT write an ephemeral session handoff document.
 - Does NOT commit or push anything to git.

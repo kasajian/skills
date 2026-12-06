@@ -18,19 +18,6 @@ npx skills update --global
 
 Or install individual skills:
 
-- w-handover
-  - Description: Write a handover document so a future session can pick up where this one left off.
-  - Install:
-
-    ```bash
-    npx skills add -g kasajian/skills w-handover
-    ```
-  - Update (per-skill):
-
-    ```bash
-    npx skills update w-handover --global
-    ```
-
 - w-persist
   - Description: Summarize the current session and persist technical/architectural reasoning to the project's documentation.
   - Install:
@@ -42,19 +29,6 @@ Or install individual skills:
 
     ```bash
     npx skills update w-persist --global
-    ```
-
-- w-setup
-  - Description: Create a project workspace for organizing work across sessions.
-  - Install:
-
-    ```bash
-    npx skills add -g kasajian/skills w-setup
-    ```
-  - Update (per-skill):
-
-    ```bash
-    npx skills update w-setup --global
     ```
 
 - w-namesession
