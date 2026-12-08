@@ -1,6 +1,6 @@
 ---
-name: w-split-commits
-description: 'Create purpose-based Git commits from existing changes, or regroup a range of unpushed commits by purpose. Use when explicitly asked for /w-split-commits, split commits, multiple commits, or commits grouped by purpose. Unlike w-gitcommit, which creates a single commit, this skill executes separate commits without editing working-tree files.'
+name: w-split-gitcommits
+description: 'Create purpose-based Git commits from existing changes, or regroup a range of unpushed commits by purpose. Use when explicitly asked for /w-split-gitcommits, split commits, multiple commits, or commits grouped by purpose. Unlike w-gitcommit, which creates a single commit, this skill executes separate commits without editing working-tree files.'
 argument-hint: "[base-ref-to-regroup]"
 metadata:
   author: kk

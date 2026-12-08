@@ -122,17 +122,17 @@ Or install individual skills:
     npx skills update w-force-cot --global
     ```
 
-- w-split-commits
+- w-split-gitcommits
   - Description: Create purpose-based Git commits from uncommitted changes or regroup unpushed commits without editing working-tree files.
   - Install:
 
     ```bash
-    npx skills add -g kasajian/skills w-split-commits
+    npx skills add -g kasajian/skills w-split-gitcommits
     ```
   - Update (per-skill):
 
     ```bash
-    npx skills update w-split-commits --global
+    npx skills update w-split-gitcommits --global
     ```
 
 Notes
