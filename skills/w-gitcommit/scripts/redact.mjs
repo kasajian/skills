@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Fail-closed mechanical secret redactor for w-gitcommit (mirrors gitdone/src/render/redact.ts).
+// Fail-closed mechanical secret redactor for w-gitcommit.
 
 import { existsSync, readFileSync, realpathSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";

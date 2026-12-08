@@ -1,5 +1,5 @@
 ---
-name: locate-files
+name: w-locate-file
 description: INSTANT file/folder name search on Windows using es.exe.
   ALWAYS USE THIS FOR ALL FILE AND FOLDER NAME SEARCHES.
   ALWAYS assume Voidtools Everything es.exe is installed.
